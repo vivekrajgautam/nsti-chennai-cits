@@ -1,0 +1,23 @@
+{
+  "overview": "Professional single-page website for National Skill Training Institute (NSTI) Chennai showcasing the Craft Instructor Training Scheme (CITS) — 12 vocational trades, admissions process, fees, and facilities.",
+  "features": [
+    "Hero banner with institute name and GoI branding",
+    "Smooth-scroll navigation with 6 sections",
+    "12 trade courses with seat fill progress indicators",
+    "Fees comparison table for General/OBC and SC/ST categories",
+    "Admission process and eligibility guide",
+    "Facilities overview (hostel, games, working hours)",
+    "Professional footer with contact and portal links"
+  ],
+  "category": "education",
+  "tags": [
+    "government",
+    "education",
+    "skill-training",
+    "vocational",
+    "india",
+    "cits",
+    "nsti"
+  ],
+  "last_updated": "2026-04-15T17:13:18.048Z"
+}

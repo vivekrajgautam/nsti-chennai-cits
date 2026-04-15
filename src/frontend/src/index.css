@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "General Sans", sans-serif;
+    --font-body: "Figtree", sans-serif;
+    --font-mono: monospace;
+    --radius: 0.5rem;
+
+    /* Light theme — GoI Navy + Saffron palette */
+    /* Background: warm off-white with blue undertone */
+    --background: 0.975 0.008 255;
+    /* Foreground: deep navy */
+    --foreground: 0.16 0.045 258;
+    /* Card: pure white */
+    --card: 1.0 0 0;
+    --card-foreground: 0.16 0.045 258;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.16 0.045 258;
+
+    /* Primary: deep navy #0A1628 */
+    --primary: 0.23 0.06 258;
+    --primary-foreground: 0.99 0 0;
+
+    /* Secondary / Accent: saffron orange #FF6B00 */
+    --secondary: 0.68 0.19 46;
+    --secondary-foreground: 0.99 0 0;
+    --muted: 0.93 0.015 255;
+    --muted-foreground: 0.5 0.025 258;
+
+    --accent: 0.68 0.19 46;
+    --accent-foreground: 0.99 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.015 255;
+    --input: 0.94 0.01 255;
+    --ring: 0.68 0.19 46;
+
+    --chart-1: 0.68 0.19 46;
+    --chart-2: 0.23 0.06 258;
+    --chart-3: 0.62 0.16 142;
+    --chart-4: 0.62 0.16 46;
+    --chart-5: 0.4 0.08 258;
+
+    --sidebar: 0.23 0.06 258;
+    --sidebar-foreground: 0.99 0 0;
+    --sidebar-primary: 0.68 0.19 46;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.68 0.19 46;
+    --sidebar-accent-foreground: 0.99 0 0;
+    --sidebar-border: 0.35 0.05 258;
+    --sidebar-ring: 0.68 0.19 46;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 700;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400 600;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Saffron CTA button */
+  .btn-primary {
+    @apply px-6 py-3 bg-secondary text-secondary-foreground font-display font-semibold rounded-md transition-smooth hover:opacity-90 shadow-sm;
+  }
+
+  /* Navy outlined button */
+  .btn-secondary {
+    @apply px-6 py-3 border-2 border-primary text-primary bg-transparent font-display font-semibold rounded-md transition-smooth hover:bg-primary hover:text-primary-foreground;
+  }
+
+  .card-elevation {
+    @apply bg-card text-card-foreground rounded-lg border border-border shadow-sm transition-smooth;
+  }
+
+  /* Saffron accent left-border for highlight cards */
+  .card-accent-left {
+    @apply border-l-4 border-l-secondary;
+  }
+
+  /* Navy gradient hero background */
+  .hero-gradient {
+    background: linear-gradient(
+      135deg,
+      oklch(0.16 0.05 258) 0%,
+      oklch(0.23 0.06 258) 40%,
+      oklch(0.3 0.07 258) 100%
+    );
+  }
+
+  /* Subtle section divider stripe */
+  .saffron-stripe {
+    background: linear-gradient(
+      90deg,
+      oklch(0.68 0.19 46) 0%,
+      oklch(0.72 0.2 46) 100%
+    );
+  }
+
+  /* Navy section background */
+  .section-navy {
+    @apply bg-primary text-primary-foreground;
+  }
+
+  .text-saffron {
+    color: oklch(0.68 0.19 46);
+  }
+
+  .bg-navy {
+    background: oklch(0.23 0.06 258);
+  }
+
+  .bg-navy-dark {
+    background: oklch(0.16 0.05 258);
+  }
+
+  .progress-fill {
+    @apply h-full rounded-full transition-all duration-700 ease-out;
+  }
+}
